@@ -54,17 +54,23 @@ wideFooter: true
   <div class="entry-grid">
     {% for agent in agents %}
     {% if agent.category == cat.id %}
-    <article class="entry" data-category="{{ agent.category }}" data-search="{{ agent.search }}">
-      <div class="entry-top"><span class="entry-id">{{ agent.id }}</span><span class="pill status-{{ agent.statusClass }}">{{ agent.statusLabel }}</span></div>
-      <h3>{{ agent.name }}</h3>
-      <p class="maker">{{ agent.maker }}</p>
-      <p class="desc">{{ agent.description | safe }}</p>
-      <div class="entry-foot">
-        <span class="entry-meta">
-          <span class="pill">{{ agent.tags }}</span>
-          <span class="entry-verified">verified {{ agent.dateVerified | shortDate }}</span>
-        </span>
-        <a class="entry-link" href="{{ agent.url }}" target="_blank" rel="noopener">visit →</a>
+    <article class="entry entry--terminal" data-category="{{ agent.category }}" data-search="{{ agent.search }}">
+      <div class="term-bar" aria-hidden="true">
+        <span class="term-dots"><span></span><span></span><span></span></span>
+        <span class="term-path">~/directory/{{ agent.id | lower }}</span>
+      </div>
+      <div class="term-body">
+        <div class="entry-top"><span class="entry-id">{{ agent.id }}</span><span class="pill status-{{ agent.statusClass }}">{{ agent.statusLabel }}</span></div>
+        <h3>{{ agent.name }}</h3>
+        <p class="maker">{{ agent.maker }}</p>
+        <p class="desc">{{ agent.description | safe }} <span class="caret" aria-hidden="true"></span></p>
+        <div class="entry-foot">
+          <span class="entry-tags"><span class="pill">{{ agent.tags }}</span></span>
+          <span class="entry-meta">
+            <span class="entry-verified">verified {{ agent.dateVerified | shortDate }}</span>
+            <a class="entry-link" href="{{ agent.url }}" target="_blank" rel="noopener">visit →</a>
+          </span>
+        </div>
       </div>
     </article>
     {% endif %}

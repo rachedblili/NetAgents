@@ -17,6 +17,20 @@
   --color-amber-bright: #f6c86a;
   --color-green: #7bbf84;
   --color-red: #d97b7b;
+  /* Fixed colors for the terminal-card content area (see .entry--terminal
+     below): that ground is always near-black, like a code block, so its
+     text keeps the dark palette's hues instead of following --color-* into
+     the light theme, where they'd go muddy against the black background.
+     The title bar (.term-bar) is real page chrome, not content, and is
+     exempt: it intentionally still follows --color-bg-raised/-border/-muted
+     so it reads as a surface of whichever theme is active. */
+  --term-border: #262b31;
+  --term-muted: #8b8776;
+  --term-text: #ece7d8;
+  --term-amber: #e0a038;
+  --term-amber-bright: #f6c86a;
+  --term-green: #7bbf84;
+  --term-red: #d97b7b;
   --max-width: 760px;
   --rail-width: 240px;
   --radius: 3px;
@@ -297,6 +311,78 @@ main > section + section, .main-col > section + section { border-top: 1px solid 
   box-shadow: 0 6px 20px -12px color-mix(in srgb, var(--color-amber) 40%, transparent);
 }
 .entry[hidden] { display: none; }
+
+/* ---------- Terminal-card treatment: directory + ecosystem entries only.
+   Applied via an extra .entry--terminal class in directory.njk / ecosystem.njk;
+   articles.njk and the homepage teaser cards keep the plain .entry / .card look. ---------- */
+.entry--terminal {
+  background: #07080a;
+  border: 1px solid color-mix(in srgb, var(--term-amber) 32%, var(--term-border));
+  position: relative;
+  overflow: hidden;
+  gap: 0;
+  padding: 0;
+}
+
+.entry--terminal .term-bar {
+  display: flex; align-items: center; gap: 0.7rem; padding: 0.6rem 1.4rem;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg-raised);
+}
+.entry--terminal .term-dots { display: flex; gap: 0.35rem; flex: none; }
+.entry--terminal .term-dots span { width: 8px; height: 8px; border-radius: 50%; display: block; }
+.entry--terminal .term-dots span:nth-child(1) { background: var(--color-red); opacity: 0.85; }
+.entry--terminal .term-dots span:nth-child(2) { background: var(--color-amber); opacity: 0.85; }
+.entry--terminal .term-dots span:nth-child(3) { background: var(--color-green); opacity: 0.85; }
+.entry--terminal .term-path {
+  font-family: var(--font-mono); font-size: 0.7rem; color: var(--color-muted);
+  letter-spacing: 0.02em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+
+.entry--terminal .term-body {
+  position: relative; padding: 1rem 1.4rem 1.25rem;
+  display: flex; flex-direction: column; gap: 0.55rem; flex: 1;
+}
+.entry--terminal .term-body::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(180deg, rgba(255,255,255,0.025) 0px, rgba(255,255,255,0.025) 1px, transparent 1px, transparent 3px);
+  mix-blend-mode: overlay;
+}
+
+.entry--terminal .entry-top { align-items: baseline; }
+.entry--terminal .entry-id { color: color-mix(in srgb, var(--term-amber) 55%, var(--term-muted)); }
+.entry--terminal .pill { border-color: color-mix(in srgb, currentColor 45%, var(--term-border)); background: transparent; }
+.entry--terminal .entry-tags .pill { color: var(--term-muted); }
+.entry--terminal .status-shipping { color: var(--term-green); }
+.entry--terminal .status-active { color: var(--term-amber-bright); }
+.entry--terminal .status-experimental, .entry--terminal .status-draft { color: var(--term-muted); }
+.entry--terminal h3 {
+  font-family: var(--font-mono); font-weight: 700; font-size: 1rem; color: var(--term-amber-bright);
+  display: flex; gap: 0.5rem;
+}
+.entry--terminal h3::before { content: ">"; color: var(--term-amber); opacity: 0.7; }
+.entry--terminal p.maker { color: color-mix(in srgb, var(--term-green) 80%, var(--term-muted)); margin: -0.35rem 0 0 1.1rem; }
+.entry--terminal p.desc { color: color-mix(in srgb, var(--term-amber) 82%, var(--term-text)); font-family: var(--font-mono); font-size: 0.86rem; line-height: 1.6; }
+
+.entry--terminal .entry-foot { flex-direction: column; gap: 0.45rem; border-top: 1px dashed color-mix(in srgb, var(--term-amber) 25%, var(--term-border)); }
+.entry--terminal .entry-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.entry--terminal .entry-meta { justify-content: space-between; }
+.entry--terminal .entry-verified { color: color-mix(in srgb, var(--term-amber) 50%, var(--term-muted)); }
+.entry--terminal .entry-link { color: var(--term-amber-bright); }
+.entry--terminal .entry-link::before { content: "$ "; opacity: 0.6; }
+
+.entry--terminal:hover { border-color: var(--term-amber-bright); box-shadow: 0 6px 24px -10px color-mix(in srgb, var(--term-amber) 55%, transparent); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .entry--terminal .caret {
+    display: inline-block; width: 0.5em; height: 1em; background: var(--term-amber-bright);
+    margin-left: 0.15em; vertical-align: -0.15em; animation: caret-blink 1.05s step-end infinite;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .entry--terminal .caret { display: inline-block; width: 0.5em; height: 1em; background: var(--term-amber-bright); margin-left: 0.15em; vertical-align: -0.15em; }
+}
+@keyframes caret-blink { 0%, 50% { opacity: 1; } 50.01%, 100% { opacity: 0; } }
 
 /* ---------- Tables ---------- */
 .data-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.92rem; }
