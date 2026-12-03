@@ -1,12 +1,12 @@
 {
   "category": "source-of-truth",
   "name": "Nautobot MCP",
-  "maker": "kvncampos (community)",
-  "statusClass": "active",
-  "statusLabel": "actively developed",
-  "description": "A community-built MCP server for Nautobot, the other major open source network source-of-truth platform, with both STDIO and HTTP deployment modes plus embedding search and RAG over Nautobot's data model. Unlike NetBox's official MCP server, this isn't built or endorsed by Nautobot's maintainer, Network to Code; treat it as a promising independent project rather than an official integration.",
+  "maker": "Network to Code (official)",
+  "statusClass": "shipping",
+  "statusLabel": "shipping (commercial)",
+  "description": "Network to Code's own MCP server for Nautobot, the other major open source network source-of-truth platform, released as v1.0 in April 2026 and connecting AI assistants directly to a Nautobot 2.x instance's data. Unlike NetBox's open source MCP server, it's offered to Nautobot customers rather than published for anyone to run, and it's a separate product from the NautobotGPT MCP server, which routes questions through NautobotGPT instead of querying Nautobot directly. Community-built alternatives exist, but the most complete one has been quiet since spring 2026.",
   "tags": "MCP · source of truth",
-  "url": "https://github.com/kvncampos/nautobot_mcp",
-  "search": "nautobot mcp server kvncampos community stdio http rag embedding search network to code",
-  "dateVerified": "2026-08-05"
+  "url": "https://docs.nautobot.com/projects/nautobot-mcp-server/en/stable/",
+  "search": "nautobot mcp server network to code official nautobotgpt source of truth kvncampos community",
+  "dateVerified": "2026-12-03"
 }

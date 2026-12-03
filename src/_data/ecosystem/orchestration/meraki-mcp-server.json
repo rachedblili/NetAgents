@@ -1,0 +1,12 @@
+{
+  "category": "orchestration",
+  "name": "Cisco Meraki MCP Server",
+  "maker": "Cisco (official)",
+  "statusClass": "active",
+  "statusLabel": "beta",
+  "description": "Cisco's own MCP server for the Meraki Dashboard API, available two ways: hosted by Cisco at a public endpoint (authenticated with a Dashboard API key, rate-limited per organization) or self-hosted from an open source repo. Turns an agent's tool calls into authenticated Dashboard API requests across Meraki networks and devices. Still labeled beta, with tool schemas allowed to change without notice, and the docs recommend keeping API keys in a secret manager rather than in client config files; scoping the key read-only is the safer default until you've decided what the agent should be allowed to change.",
+  "tags": "MCP · Meraki",
+  "url": "https://developer.cisco.com/meraki/api-v1/mcp-server/",
+  "search": "cisco meraki mcp server official dashboard api hosted self-hosted beta ciscodevnet",
+  "dateVerified": "2026-12-03"
+}

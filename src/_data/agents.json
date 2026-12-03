@@ -6,24 +6,24 @@
     "maker": "HPE Juniper Networks",
     "statusClass": "shipping",
     "statusLabel": "shipping",
-    "description": "One of the earliest and most mature entries in this space. Marvis sits on top of Juniper's Mist AI telemetry and answers plain-language questions about wired, wireless, and SD-WAN health. \"Marvis Actions\" goes further and proactively remediates common issues: bad cables, missing VLANs, DHCP and 802.1X failures. \"Marvis Minis\" continuously simulate client connections in the background so problems surface before a real user hits them.",
+    "description": "One of the earliest and most mature entries in this space. Marvis sits on top of Juniper's Mist AI telemetry and answers plain-language questions about wired, wireless, and SD-WAN health. \"Marvis Actions\" goes further and proactively remediates common issues: bad cables, missing VLANs, DHCP and 802.1X failures. \"Marvis Minis\" continuously simulate client connections in the background so problems surface before a real user hits them. Since the HPE acquisition, Marvis has become the AI engine across HPE's networking lines, with its self-driving framework brought into HPE Aruba Central as of June 2026.",
     "tags": "wired · wireless · SD-WAN",
     "url": "https://www.juniper.net/us/en/dm/marvis-actions.html",
-    "search": "marvis virtual network assistant vna hpe juniper networks mist ai wireless wired sd-wan marvis actions minis",
-    "dateVerified": "2026-07-31"
+    "search": "marvis virtual network assistant vna hpe juniper networks mist ai wireless wired sd-wan marvis actions minis hpe aruba central self-driving network",
+    "dateVerified": "2026-12-03"
   },
   {
     "id": "NA-002",
     "category": "vendor",
-    "name": "Cisco AI Assistant for Networking",
+    "name": "Cisco AI Assistant & AI Canvas (Cloud Control)",
     "maker": "Cisco Systems",
     "statusClass": "shipping",
     "statusLabel": "shipping",
-    "description": "A conversational layer across Catalyst Center and the Meraki dashboard, built on retrieval-augmented generation against Cisco's own documentation and telemetry, with filters aimed at catching hallucinated answers. The more interesting pieces are narrower: AI-RRM schedules radio channel changes during actual quiet hours instead of reacting to every blip, and an AI-driven packet analyzer can trigger its own captures and hand back a root cause instead of a raw pcap.",
-    "tags": "wireless · assurance · WAN",
-    "url": "https://www.cisco.com/site/us/en/learn/topics/artificial-intelligence/what-is-agentic-operations-agenticops.html",
-    "search": "cisco ai assistant for networking catalyst center meraki ai-rrm packet analyzer thousandeyes rag",
-    "dateVerified": "2026-07-31"
+    "description": "Cisco's agentic layer now lives in Cisco Cloud Control, generally available to U.S. customers since August 2026, which ties Meraki, Catalyst Center, Catalyst SD-WAN, Nexus Dashboard, ThousandEyes, and Splunk together under one inventory, topology, and alert view. The AI Assistant runs throughout it and can take supported, permission-bound actions; AI Canvas is a shared workspace where engineers and agents investigate an issue together; Agentic Workflows turn recurring fixes into reusable automations. Narrower long-standing pieces still stand out: AI-RRM schedules radio channel changes during actual quiet hours, and an AI-driven packet analyzer can trigger its own captures and hand back a root cause instead of a raw pcap. Outside the U.S., availability is still pending.",
+    "tags": "campus · data center · SD-WAN",
+    "url": "https://blogs.cisco.com/ai/cisco-cloud-control-us-general-availability",
+    "search": "cisco ai assistant networking ai canvas cloud control agenticops agentic workflows catalyst center meraki nexus thousandeyes splunk ai-rrm packet analyzer",
+    "dateVerified": "2026-12-03"
   },
   {
     "id": "NA-003",
@@ -32,24 +32,24 @@
     "maker": "Arista Networks",
     "statusClass": "shipping",
     "statusLabel": "shipping",
-    "description": "Built on Arista's Network Data Lake, AVA's core trick is learning what \"normal\" looks like across a fleet so it can narrow in on the small residue of anomalous behavior rather than every deviation. That same approach has been extended into AI data center fabrics, watching ECN marks, PFC pause frames, and buffer utilization on GPU clusters. In the campus and SD-WAN side, \"Ask AVA\" translates zero-trust segmentation policy into plain language.",
+    "description": "Built on Arista's Network Data Lake, AVA's core trick is learning what \"normal\" looks like across a fleet so it can narrow in on the small residue of anomalous behavior rather than every deviation. That same approach has been extended into AI data center fabrics, watching ECN marks, PFC pause frames, and buffer utilization on GPU clusters. In the campus and SD-WAN side, \"Ask AVA\" translates zero-trust segmentation policy into plain language. Newer additions push it from answering questions toward watching the network unprompted (AVA Insights) and toward exposing its tools and data to outside agents over MCP.",
     "tags": "data center · campus · SD-WAN",
     "url": "https://www.arista.com/assets/data/pdf/Whitepapers/Arista-AVA-Whitepaper.pdf",
-    "search": "arista ava autonomous virtual assist eos netdl ai data center ai fabric ask ava velocloud zero trust",
-    "dateVerified": "2026-07-31"
+    "search": "arista ava autonomous virtual assist eos netdl ai data center ai fabric ask ava velocloud zero trust ava insights mcp",
+    "dateVerified": "2026-12-03"
   },
   {
     "id": "NA-004",
     "category": "vendor",
-    "name": "Extreme AI Expert",
+    "name": "Extreme Agent ONE",
     "maker": "Extreme Networks",
     "statusClass": "shipping",
     "statusLabel": "shipping",
-    "description": "Part of Extreme Platform ONE, positioned as a multimodal conversational agent spanning both networking and security tasks instead of staying in one lane. Newer to market than Marvis or AVA, so the feature set is worth watching mature before taking the launch materials at face value.",
-    "tags": "networking · security",
-    "url": "https://extremeplatformone.com/",
-    "search": "extreme ai expert extreme networks platform one multimodal conversational",
-    "dateVerified": "2026-07-31"
+    "description": "Extreme's agent for Platform ONE, shipping in two modes on very different timelines. Coworker, generally available since September 2026 and included in Platform ONE subscriptions, monitors the network, sends proactive \"nudges\" when something looks off, answers questions against network data and documentation, and can hand a case to Extreme's support team. Operator, the always-on mode meant to act on its own within defined governance boundaries, was originally due in Q4 2026 and has since slipped to the first half of 2027, so for now only the assistive half is real.",
+    "tags": "wired · wireless · security",
+    "url": "https://www.extremenetworks.com/platform-one/agent-one-coworker",
+    "search": "extreme networks agent one coworker operator platform one ai expert nudge talk to data gtac",
+    "dateVerified": "2026-12-03"
   },
   {
     "id": "NA-005",
@@ -102,6 +102,32 @@
     "url": "https://www.servicenow.com/community/telecom-articles/autonomous-networks-accountable-ai/ta-p/3547269",
     "search": "servicenow ai control tower autonomous networks telecom intent oss bss crm",
     "dateVerified": "2026-07-31"
+  },
+  {
+    "id": "NA-027",
+    "category": "overlay",
+    "name": "Agentic NetOps Platform",
+    "maker": "NetBrain",
+    "statusClass": "shipping",
+    "statusLabel": "shipping",
+    "description": "A team of task-specific agents rather than a single assistant: Diagnosis (plain-language questions down to a root cause), Change (evaluates a proposed change before it happens, helps implement it, then confirms the outcome), and Assessment (scans for known issues and drift from baseline). Agents reason over NetBrain's live network model and hand off to its existing runbook automation for the actual work, with recommendations audited and approved before anything acts. An AI Agent Studio lets teams build their own agents, and the underlying harness is exposed over MCP for outside agents.",
+    "tags": "multi-vendor · change · troubleshooting",
+    "url": "https://www.netbrain.com/news/governed-agentic-netops-agents/",
+    "search": "netbrain agentic netops diagnosis change assessment agent studio harness mcp runbook automation drift",
+    "dateVerified": "2026-12-03"
+  },
+  {
+    "id": "NA-028",
+    "category": "overlay",
+    "name": "AI Advisor",
+    "maker": "Kentik (Infoblox)",
+    "statusClass": "shipping",
+    "statusLabel": "shipping",
+    "description": "An agent that reasons over Kentik's flow and device telemetry to help triage and troubleshoot incidents, suggest remediation, and forecast capacity run-out before it bites. It can call out to Infoblox as a sub-agent and query PeeringDB for interconnection data, and a hosted MCP server lets outside agents (Claude Code, Copilot, and similar) query it directly. Infoblox completed its acquisition of Kentik in August 2026, so expect this to fold further into Infoblox's DNS and IPAM data over time.",
+    "tags": "flow · observability · capacity",
+    "url": "https://www.kentik.com/product/ai-advisor/",
+    "search": "kentik ai advisor infoblox flow telemetry observability capacity planning peeringdb mcp server",
+    "dateVerified": "2026-12-03"
   },
   {
     "id": "NA-026",

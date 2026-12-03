@@ -1,0 +1,12 @@
+{
+  "category": "standards",
+  "name": "Agent2Agent Protocol (A2A)",
+  "maker": "Agentic AI Foundation (Linux Foundation)",
+  "statusClass": "shipping",
+  "statusLabel": "stable 1.0 specification",
+  "description": "The complement to MCP: where MCP connects an agent to tools and data, A2A defines how independent agents discover each other's capabilities and hand work back and forth, including across vendors and organizations. Launched by Google in 2025, it reached its first stable specification (v1.0) in March 2026 and in August 2026 moved into the Agentic AI Foundation alongside MCP. In networking it's starting to show up as the agent-to-agent layer in vendor platforms and in an individual IETF draft applying it to network management agents.",
+  "tags": "standards · protocol",
+  "url": "https://a2a-protocol.org/",
+  "search": "a2a agent2agent protocol google linux foundation agentic ai foundation agent interoperability discovery agent card",
+  "dateVerified": "2026-12-03"
+}

@@ -1,0 +1,12 @@
+{
+  "category": "standards",
+  "name": "IETF Agent Communication Protocols (agentproto)",
+  "maker": "IETF (working group)",
+  "statusClass": "active",
+  "statusLabel": "chartered working group",
+  "description": "Unlike the individual drafts elsewhere in this category, an actual chartered IETF working group, approved in October 2026 after a working-group-forming BoF at IETF 126 in Vienna. Its charter targets a common baseline protocol for agent dialog plus a reference architecture tying together related building blocks, coordinating with the IETF's OAuth and workload-identity work. It's general agent-to-agent plumbing rather than anything network-management-specific, and it's early, but this is the venue where an IETF agent standard would actually come from.",
+  "tags": "standards · IETF",
+  "url": "https://datatracker.ietf.org/wg/agentproto/about/",
+  "search": "ietf agentproto agent communication protocols working group charter bof ietf 126 agent dialog reference architecture",
+  "dateVerified": "2026-12-03"
+}

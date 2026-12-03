@@ -1,0 +1,12 @@
+{
+  "category": "security",
+  "name": "OWASP Top 10 for Agentic Applications",
+  "maker": "OWASP GenAI Security Project",
+  "statusClass": "shipping",
+  "statusLabel": "published (2026 edition)",
+  "description": "The broader sibling of the MCP Top 10: a peer-reviewed list of the most critical risks for autonomous agents in general, including goal hijacking, tool misuse, privilege and identity abuse, and agentic supply-chain vulnerabilities. Released in December 2025 as the 2026 edition, alongside a practical guide to securing agentic applications. The tool-misuse and privilege categories map almost directly onto the question every network agent raises: what can it touch, under whose credentials, and who approved it.",
+  "tags": "security · standards",
+  "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications/",
+  "search": "owasp top 10 agentic applications agentic ai security goal hijacking tool misuse privilege abuse identity supply chain genai security project",
+  "dateVerified": "2026-12-03"
+}
