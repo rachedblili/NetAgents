@@ -50,16 +50,17 @@ wideFooter: true
   <div class="entry-grid">
     {% for item in ecosystem %}
     {% if item.category == cat.id %}
-    <article class="entry entry--terminal" data-category="{{ item.category }}" data-search="{{ item.search }}">
-      <div class="term-bar" aria-hidden="true">
-        <span class="term-dots"><span></span><span></span><span></span></span>
+    <article class="entry entry--terminal" id="{{ item.id | lower }}" data-category="{{ item.category }}" data-search="{{ item.search }}">
+      <div class="term-bar">
+        <span class="term-dots"><span aria-hidden="true"></span><span aria-hidden="true"></span><button type="button" class="term-max" aria-label="Open full entry: {{ item.name }}" title="Open full entry"></button></span>
         <span class="term-path">~/ecosystem/{{ item.id | lower }}</span>
+        <span class="pill term-status status-{{ item.statusClass }}">{{ item.statusLabel }}</span>
       </div>
       <div class="term-body">
-        <div class="entry-top"><span class="entry-id">{{ item.id }}</span><span class="pill status-{{ item.statusClass }}">{{ item.statusLabel }}</span></div>
         <h3>{{ item.name }}</h3>
         <p class="maker">{{ item.maker }}</p>
         <p class="desc">{{ item.description | safe }} <span class="caret" aria-hidden="true"></span></p>
+        <button type="button" class="term-more" hidden>--More--</button>
         <div class="entry-foot">
           <span class="entry-tags"><span class="pill">{{ item.tags }}</span></span>
           <span class="entry-meta">
@@ -87,4 +88,5 @@ wideFooter: true
 
 {% block scripts %}
 <script src="/assets/js/ecosystem.js"></script>
+<script src="/assets/js/term-dialog.js"></script>
 {% endblock %}

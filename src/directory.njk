@@ -54,16 +54,17 @@ wideFooter: true
   <div class="entry-grid">
     {% for agent in agents %}
     {% if agent.category == cat.id %}
-    <article class="entry entry--terminal" data-category="{{ agent.category }}" data-search="{{ agent.search }}">
-      <div class="term-bar" aria-hidden="true">
-        <span class="term-dots"><span></span><span></span><span></span></span>
+    <article class="entry entry--terminal" id="{{ agent.id | lower }}" data-category="{{ agent.category }}" data-search="{{ agent.search }}">
+      <div class="term-bar">
+        <span class="term-dots"><span aria-hidden="true"></span><span aria-hidden="true"></span><button type="button" class="term-max" aria-label="Open full entry: {{ agent.name }}" title="Open full entry"></button></span>
         <span class="term-path">~/directory/{{ agent.id | lower }}</span>
+        <span class="pill term-status status-{{ agent.statusClass }}">{{ agent.statusLabel }}</span>
       </div>
       <div class="term-body">
-        <div class="entry-top"><span class="entry-id">{{ agent.id }}</span><span class="pill status-{{ agent.statusClass }}">{{ agent.statusLabel }}</span></div>
         <h3>{{ agent.name }}</h3>
         <p class="maker">{{ agent.maker }}</p>
         <p class="desc">{{ agent.description | safe }} <span class="caret" aria-hidden="true"></span></p>
+        <button type="button" class="term-more" hidden>--More--</button>
         <div class="entry-foot">
           <span class="entry-tags"><span class="pill">{{ agent.tags }}</span></span>
           <span class="entry-meta">
@@ -91,4 +92,5 @@ wideFooter: true
 
 {% block scripts %}
 <script src="/assets/js/directory.js"></script>
+<script src="/assets/js/term-dialog.js"></script>
 {% endblock %}
