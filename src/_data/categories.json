@@ -3,30 +3,35 @@
     "id": "vendor",
     "icon": "icon-vendor.png",
     "title": "Full-stack vendor platforms",
+    "summary": "Marvis, Cisco's AI Assistant, Arista AVA, and the assistants vendors are building directly into router and switch operating systems.",
     "description": "The deepest integrations come from vendors who control the hardware and telemetry pipeline end to end. These agents are built into the router, switch, and wireless operating systems themselves, which gives them access to signal a third-party tool doesn't get."
   },
   {
     "id": "overlay",
     "icon": "icon-overlay.png",
     "title": "Observability & overlay platforms",
+    "summary": "Vendor-agnostic platforms that sit above the network, correlating multi-vendor telemetry and proposing (or executing) changes.",
     "description": "Vendor-agnostic tools that sit above a mixed-vendor environment, pulling in telemetry through open APIs and correlating across gear the vendor platforms above can't see into."
   },
   {
     "id": "security",
     "icon": "icon-security.png",
     "title": "Security-centric agents",
+    "summary": "Agents built for threat detection, policy translation, and SOC triage rather than general operations.",
     "description": "Agents built specifically for threat detection and policy enforcement, where the tolerance for error is lower and the models involved are often purpose-trained rather than a general-purpose LLM."
   },
   {
     "id": "specialized",
     "icon": "icon-specialized.png",
     "title": "Specialized agent catalogs",
+    "summary": "Rather than one monolithic assistant, some platforms take a modular approach: dozens of narrowly scoped agents, each built for one specific task, that can be combined for a given workflow.",
     "description": "Rather than one monolithic assistant, some platforms take a modular approach: dozens of narrowly scoped agents, each built for one specific task, that can be combined for a given workflow."
   },
   {
     "id": "opensource",
     "icon": "icon-opensource.png",
     "title": "Open source, community & research",
+    "summary": "MCP servers, community automation projects, and the academic work exploring how agents route tasks between each other.",
     "description": "The open source layer is where a lot of the experimentation is happening, from official vendor tooling to weekend projects to academic papers on how agents should route work to each other."
   }
 ]

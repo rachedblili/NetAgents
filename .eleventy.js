@@ -29,6 +29,17 @@ module.exports = function (eleventyConfig) {
     items.filter((i) => i.section === section)
   );
 
+  // Strips parenthetical asides from an entry name for compact lists:
+  // "AVA (Autonomous Virtual Assist)" -> "AVA".
+  eleventyConfig.addFilter("shortName", (name) => String(name).replace(/\s*\([^)]*\)\s*/g, " ").trim());
+
+  // Estimated reading time in minutes for a page, from its source file.
+  eleventyConfig.addFilter("readingTime", (inputPath) => {
+    const src = require("fs").readFileSync(inputPath, "utf8").replace(/^---[\s\S]*?---/, "");
+    const words = src.replace(/<[^>]*>/g, " ").replace(/{[%{#][\s\S]*?[%}#]}/g, " ").split(/\s+/).filter(Boolean).length;
+    return Math.max(2, Math.round(words / 230));
+  });
+
   eleventyConfig.addCollection("articles", (collectionApi) => {
     return collectionApi.getFilteredByGlob("src/articles/*.njk").sort((a, b) => b.date - a.date);
   });
